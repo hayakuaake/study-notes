@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"7a638dca62ad6c0f","x":-1160,"y":-360,"width":1100,"height":480,"type":"file","file":"Biology/seasonal-resource/Finale-exam-Sugg-answer-(CQ)-(Board)-class-9-finale-exam.md"},
+		{"id":"50ad564ccc102bcc","x":-500,"y":240,"width":440,"height":400,"type":"file","file":"Biology/seasonal-resource/samll-question-answer-(book)-finale_exam.md"}
+	],
+	"edges":[
+		{"id":"e294ff534c6058cb","fromNode":"7a638dca62ad6c0f","fromSide":"bottom","toNode":"50ad564ccc102bcc","toSide":"top"}
+	]
+}
